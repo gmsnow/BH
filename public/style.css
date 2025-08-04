@@ -1,0 +1,12 @@
+body {
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    direction: rtl;
+    background-color: #f0f0f0;
+    padding: 2rem;
+  }
+  .Logo {
+    height: 200px;
+    width: 200px;
+    margin-top: 200px;
+  }
